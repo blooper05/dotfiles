@@ -5,5 +5,3 @@ set -ex
 # nvim --headless '+Lazy! sync' +quitall
 
 cpanm --notest Neovim::Ext
-
-rm -rf "$HOME/.copilot/"

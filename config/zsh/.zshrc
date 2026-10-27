@@ -213,6 +213,9 @@ export CLAUDE_CONFIG_DIR=$XDG_CONFIG_HOME/claude
 # Codex {{{2
 export CODEX_HOME=$XDG_CONFIG_HOME/codex
 
+# Copilot {{{2
+export COPILOT_HOME=$XDG_STATE_HOME/copilot
+
 # Serena {{{2
 export SERENA_HOME=$XDG_DATA_HOME/serena
 
