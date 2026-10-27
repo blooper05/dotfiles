@@ -15,7 +15,6 @@ if [[ "$answer" =~ ^[Yy]$ ]]; then
 
 	herdr --skill | tee "$CLAUDE_CONFIG_DIR/skills/herdr/SKILL.md"
 
-	gh skill install agavra/tuicr --all '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
 	gh skill install mattpocock/skills grill-me '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
 	gh skill install mattpocock/skills grill-with-docs '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
 	gh skill install mattpocock/skills grilling '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force

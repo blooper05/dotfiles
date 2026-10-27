@@ -1,4 +1,3 @@
-tap "agavra/tap"
 tap "blooper05/tap"
 tap "k1low/tap"
 
@@ -45,7 +44,6 @@ brew "wordnet"
 brew "xh"
 brew "yq"
 brew "zsh"
-brew "agavra/tap/tuicr", trusted: true
 brew "k1low/tap/git-wt", trusted: true
 brew "k1low/tap/roots", trusted: true
 
