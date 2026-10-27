@@ -40,7 +40,7 @@ redis-cli = "8.10.1"
 sops = "3.13.3"
 trivy = "0.76.1"
 
-"aqua:babarot/gh-infra" = "0.17.4"
+"aqua:babarot/gh-infra" = "0.17.5"
 "aqua:suzuki-shunsuke/pinact" = "5.0.2"
 act = "0.2.89"
 github-cli = "2.103.2"
@@ -71,7 +71,7 @@ terraform-docs = "0.24.0"
 terragrunt = "1.2.1"
 tflint = "0.65.0"
 tfsec = "1.28.14"
-tfupdate = "0.10.2"
+tfupdate = "0.10.3"
 
 "pipx:plamo-translate" = { version = "1.1.1", python = "3.13" }
 
@@ -88,7 +88,7 @@ tfupdate = "0.10.2"
 "npm:ctx7" = "0.8.2"
 "npm:task-master-ai" = "0.43.1"
 "pipx:oraios/serena" = { version = "v2.1.0", python = "3.14" }
-agent-browser = "0.39.2"
+agent-browser = "0.39.4"
 
 [settings]
 idiomatic_version_file_enable_tools = ["go", "node", "ruby"]
