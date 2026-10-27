@@ -1,0 +1,9 @@
+[hotkeys]
+custom = []
+
+    [hotkeys.app.activate]
+    carbonKeyCode = 49
+    carbonModifiers = 4096
+
+[settings]
+launcherInputSourceIdentifier = 'com.apple.keylayout.ABC'
