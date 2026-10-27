@@ -18,7 +18,7 @@ EOF
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 /opt/homebrew/bin/brew bundle --file="$HOME/.config/homebrew/Brewfile"
 
-ollama pull gpt-oss:20b
-ollama pull devstral-small-2:24b
-ollama pull mistral-small3.2:24b
-ollama pull mitmul/plamo-2-translate:F16
+/opt/homebrew/bin/ollama pull gpt-oss:20b
+/opt/homebrew/bin/ollama pull devstral-small-2:24b
+/opt/homebrew/bin/ollama pull mistral-small3.2:24b
+/opt/homebrew/bin/ollama pull mitmul/plamo-2-translate:F16
