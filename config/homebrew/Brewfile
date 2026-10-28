@@ -99,7 +99,6 @@ cask "slack"
 cask "tableplus"
 cask "thebrowsercompany-dia"
 cask "todoist-app"
-cask "tuna"
 cask "twingate"
 # cask "vmware-fusion"
 # cask "vox"
@@ -107,6 +106,7 @@ cask "yaak"
 # cask "zeplin"
 # cask "zoom"
 cask "blooper05/tap/kanary", trusted: true
+cask "mikker/tap/tuna", trusted: true
 
 # mas "DaVinci Resolve", id: 571213070
 # mas "EdgeView 2", id: 1206246482
