@@ -4,7 +4,6 @@
     "k1low/tap/roots"
   ],
   "trustedcasks": [
-    "blooper05/tap/kanary",
-    "mikker/tap/poof"
+    "blooper05/tap/kanary"
   ]
 }
