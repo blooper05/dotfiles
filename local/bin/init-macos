@@ -220,3 +220,10 @@ defaults -currentHost write com.apple.ImageCapture disableHotPlug -bool true
 
 # Get Hammerspoon to follow the XDG Base Directory Specification
 defaults write org.hammerspoon.Hammerspoon MJConfigFile "$HOME/.config/hammerspoon/init.lua"
+
+# Get Poof to follow the XDG Base Directory Specification
+defaults write com.brnbw.Poof Poof.configDirectoryPath -string "$HOME/.config/poof"
+
+# Get Tuna to follow the XDG Base Directory Specification
+defaults write com.brnbw.Tuna ConfigSyncUsesCustomFolder -bool true
+defaults write com.brnbw.Tuna ConfigSyncCustomFolderPath -string "$HOME/.config/tuna"
