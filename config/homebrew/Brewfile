@@ -107,6 +107,7 @@ cask "yaak"
 # cask "zeplin"
 # cask "zoom"
 cask "blooper05/tap/kanary", trusted: true
+cask "mikker/tap/poof", trusted: true
 
 # mas "DaVinci Resolve", id: 571213070
 # mas "EdgeView 2", id: 1206246482
