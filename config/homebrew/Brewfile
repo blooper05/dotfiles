@@ -101,7 +101,6 @@ cask "thebrowsercompany-dia"
 cask "todoist-app"
 cask "twingate"
 # cask "vmware-fusion"
-# cask "vox"
 cask "yaak"
 cask "blooper05/tap/kanary", trusted: true
 cask "mikker/tap/tuna", trusted: true
