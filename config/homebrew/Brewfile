@@ -104,7 +104,6 @@ cask "twingate"
 # cask "vox"
 cask "yaak"
 # cask "zeplin"
-# cask "zoom"
 cask "blooper05/tap/kanary", trusted: true
 cask "mikker/tap/tuna", trusted: true
 
