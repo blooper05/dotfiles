@@ -6,6 +6,7 @@ model_reasoning_effort = "medium"
 notify = ["$CODEX_HOME/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
 
 [desktop]
+conversationDetailMode = "STEPS_PROSE"
 followUpQueueMode = "queue"
 git-worktree-root = "$XDG_STATE_HOME/codex/worktrees"
 projectlessWorkspaceRoot = "$XDG_DATA_HOME/codex/tasks"
