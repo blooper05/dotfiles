@@ -103,7 +103,6 @@ cask "twingate"
 # cask "vmware-fusion"
 # cask "vox"
 cask "yaak"
-# cask "zeplin"
 cask "blooper05/tap/kanary", trusted: true
 cask "mikker/tap/tuna", trusted: true
 
