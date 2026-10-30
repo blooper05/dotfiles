@@ -24,7 +24,7 @@
   "stylelint-language-server": "1.1.1",
   "stylelint-lsp": "2.0.1",
   "taplo": "0.10.0",
-  "terraform-ls": "v0.39.0",
+  "terraform-ls": "v0.39.1",
   "typescript-language-server": "6.0.2",
   "yaml-language-server": "2.0.0"
 }
