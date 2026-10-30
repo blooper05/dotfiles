@@ -7,7 +7,6 @@
       "ignore" : "never"
     }
   ],
-  "hapticOnCommit" : false,
   "layoutMode" : "windowPreview",
   "nextScopedShortcutID" : 0,
   "scopedShortcutList" : [
