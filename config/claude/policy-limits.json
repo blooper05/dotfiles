@@ -3,9 +3,6 @@
     "allow_product_feedback": {
       "allowed": false
     },
-    "allow_cobalt_plinth_alkanet": {
-      "allowed": false
-    },
     "allow_connector_file_downloads": {
       "allowed": false
     },
