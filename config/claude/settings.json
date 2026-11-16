@@ -239,9 +239,9 @@
     "pr-review-toolkit@claude-code-plugins": false,
     "ralph-wiggum@claude-code-plugins": false,
     "eli5@claude-community": true,
-    "codex@openai-codex": true,
     "crit-tui@crit": true,
     "crit@crit": true,
+    "codex@openai-codex": true,
     "visual-explainer@visual-explainer-marketplace": true,
     "pstack@cursor-plugins": true
   },
@@ -270,16 +270,16 @@
         "repo": "anthropics/skills"
       }
     },
-    "openai-codex": {
-      "source": {
-        "source": "github",
-        "repo": "openai/codex-plugin-cc"
-      }
-    },
     "crit": {
       "source": {
         "source": "github",
         "repo": "tomasz-tomczyk/crit"
+      }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
       }
     },
     "visual-explainer-marketplace": {
