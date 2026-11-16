@@ -5,7 +5,7 @@ description: |-
     Use even when you think you know the answer — do not rely on training data for API details, signatures, or configuration options as they are frequently outdated. Always verify against current docs. Prefer this over web search for library documentation and API details.
 metadata:
     github-path: skills/find-docs
-    github-ref: refs/tags/@upstash/context7-tools-ai-sdk@1.0.4
+    github-ref: refs/tags/@upstash/context7-sdk@0.7.1
     github-repo: https://github.com/upstash/context7
     github-tree-sha: 909aeb8682313970ebfe48b63b149400c8bd65b5
 name: find-docs
