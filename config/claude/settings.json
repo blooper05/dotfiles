@@ -239,8 +239,8 @@
     "pr-review-toolkit@claude-code-plugins": false,
     "ralph-wiggum@claude-code-plugins": false,
     "eli5@claude-community": true,
-    "crit-tui@crit": true,
     "crit@crit": true,
+    "crit-tui@crit": true,
     "pstack@cursor-plugins": true,
     "codex@openai-codex": true,
     "visual-explainer@visual-explainer-marketplace": true
