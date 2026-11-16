@@ -41,8 +41,8 @@ sops = "3.13.3"
 trivy = "0.76.2"
 
 "aqua:babarot/gh-infra" = "0.20.0"
+"aqua:github/gh-actions-lock" = "0.4.1"
 "aqua:suzuki-shunsuke/pinact" = "5.0.2"
-"github:github/gh-actions-lock" = { version = "0.4.1", rename_exe = "gh-actions-lock" }
 act = "0.2.97"
 github-cli = "2.104.0"
 
