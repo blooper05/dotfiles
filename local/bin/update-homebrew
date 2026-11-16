@@ -13,10 +13,9 @@ if [[ "$answer" =~ ^[Yy]$ ]]; then
 	claude plugin update --scope=user crit-tui@crit
 	claude plugin update --scope=user crit@crit
 	claude plugin update --scope=user mattpocock-skills@claude-plugins-official
+	claude plugin update --scope=user yomiyasu@yomiyasu
 
 	herdr --skill | tee "$CLAUDE_CONFIG_DIR/skills/herdr/SKILL.md"
-
-	gh skill install nanaism/yomiyasu yomiyasu '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
 fi
 
 rm -rf "$HOME/.colima/"

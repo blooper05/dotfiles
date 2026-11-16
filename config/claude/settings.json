@@ -244,7 +244,8 @@
     "crit-tui@crit": true,
     "pstack@cursor-plugins": true,
     "codex@openai-codex": true,
-    "visual-explainer@visual-explainer-marketplace": true
+    "visual-explainer@visual-explainer-marketplace": true,
+    "yomiyasu@yomiyasu": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -293,6 +294,12 @@
       "source": {
         "source": "github",
         "repo": "nicobailon/visual-explainer"
+      }
+    },
+    "yomiyasu": {
+      "source": {
+        "source": "github",
+        "repo": "nanaism/yomiyasu"
       }
     }
   },
