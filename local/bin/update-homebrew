@@ -10,9 +10,14 @@ if [[ "$answer" =~ ^[Yy]$ ]]; then
 	brew upgrade luajit neovim tree-sitter-cli utf8proc --fetch-HEAD
 	brew bundle upgrade --force-cleanup
 
+	claude plugin update --scope=user codex@openai-codex
 	claude plugin update --scope=user crit-tui@crit
 	claude plugin update --scope=user crit@crit
+	claude plugin update --scope=user eli5@claude-community
 	claude plugin update --scope=user mattpocock-skills@claude-plugins-official
+	claude plugin update --scope=user pstack@cursor-plugins
+	claude plugin update --scope=user skill-creator@claude-plugins-official
+	claude plugin update --scope=user visual-explainer@visual-explainer-marketplace
 	claude plugin update --scope=user yomiyasu@yomiyasu
 
 	herdr --skill | tee "$CLAUDE_CONFIG_DIR/skills/herdr/SKILL.md"
