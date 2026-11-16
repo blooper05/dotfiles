@@ -229,15 +229,15 @@
   },
   "enabledPlugins": {
     "cc-plugin-you-should-know@builtin": true,
-    "code-review@claude-code-plugins": false,
-    "feature-dev@claude-code-plugins": false,
-    "pr-review-toolkit@claude-code-plugins": false,
-    "ralph-wiggum@claude-code-plugins": false,
     "code-review@claude-plugins-official": false,
     "code-simplifier@claude-plugins-official": true,
     "pr-review-toolkit@claude-plugins-official": false,
     "skill-creator@claude-plugins-official": true,
     "superpowers@claude-plugins-official": false,
+    "code-review@claude-code-plugins": false,
+    "feature-dev@claude-code-plugins": false,
+    "pr-review-toolkit@claude-code-plugins": false,
+    "ralph-wiggum@claude-code-plugins": false,
     "eli5@claude-community": true,
     "codex@openai-codex": true,
     "crit-tui@crit": true,
@@ -246,16 +246,16 @@
     "pstack@cursor-plugins": true
   },
   "extraKnownMarketplaces": {
-    "claude-code-plugins": {
-      "source": {
-        "source": "github",
-        "repo": "anthropics/claude-code"
-      }
-    },
     "claude-plugins-official": {
       "source": {
         "source": "github",
         "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "claude-code-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-code"
       }
     },
     "claude-community": {
