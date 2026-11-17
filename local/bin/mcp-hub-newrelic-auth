@@ -1,0 +1,166 @@
+#!/usr/bin/env -S deno run --allow-env=XDG_DATA_HOME --allow-net=127.0.0.1:37373,oauth2.service.newrelic.com --allow-read --allow-run=open --allow-write
+
+const AUTH_ENDPOINT = "https://oauth2.service.newrelic.com/oauth2/auth";
+const TOKEN_ENDPOINT = "https://oauth2.service.newrelic.com/oauth2/token";
+const RESOURCE = "https://mcp.newrelic.com/mcp/";
+const SCOPE = "observability:read offline_access";
+
+const LOOPBACK_HOST = "127.0.0.1";
+const MCP_HUB_PORT = 37373;
+const CALLBACK_PORT = 37373;
+const REDIRECT_URI = `http://localhost:${CALLBACK_PORT}/oauth/callback`;
+
+const DATA_HOME = Deno.env.get("XDG_DATA_HOME");
+const STORAGE_PATH = `${DATA_HOME}/mcp-hub/oauth-storage.json`;
+
+type Tokens = {
+  access_token: string;
+  token_type: string;
+  expires_in?: number;
+  scope?: string;
+  refresh_token?: string;
+};
+
+type OAuthEntry = {
+  clientInfo: { client_id: string; client_secret?: string };
+  tokens?: Tokens;
+};
+
+type OAuthStorage = Record<string, OAuthEntry>;
+
+type Pkce = { codeVerifier: string; codeChallenge: string };
+
+async function assertMcpHubStopped(): Promise<void> {
+  // Why not rely on AddrInUse from Deno.serve:
+  // mcp-hub listens on ::, and binding 127.0.0.1 still succeeds beside it.
+  const connection = await Deno.connect({
+    hostname: LOOPBACK_HOST,
+    port: MCP_HUB_PORT,
+  }).catch((): null => null);
+  if (connection) {
+    connection.close();
+    throw new Error(
+      `mcp-hub is running on port ${MCP_HUB_PORT}; stop it first`,
+    );
+  }
+}
+
+async function readStorage(): Promise<OAuthStorage> {
+  return JSON.parse(await Deno.readTextFile(STORAGE_PATH));
+}
+
+async function createPkce(): Promise<Pkce> {
+  const base64url = { alphabet: "base64url", omitPadding: true } as const;
+
+  const codeVerifier = crypto.getRandomValues(new Uint8Array(32))
+    .toBase64(base64url);
+  const digest = await crypto.subtle.digest(
+    "SHA-256",
+    new TextEncoder().encode(codeVerifier),
+  );
+  const codeChallenge = new Uint8Array(digest).toBase64(base64url);
+
+  return { codeVerifier, codeChallenge };
+}
+
+async function waitForCallback(state: string): Promise<URLSearchParams> {
+  const received = Promise.withResolvers<URLSearchParams>();
+
+  const server = Deno.serve(
+    { hostname: LOOPBACK_HOST, port: CALLBACK_PORT, onListen(): void {} },
+    (request: Request): Response => {
+      const { searchParams } = new URL(request.url);
+      if (searchParams.get("state") !== state) {
+        return new Response("Bad Request", { status: 400 });
+      }
+      received.resolve(searchParams);
+      return new Response("Authorization received. You can close this tab.");
+    },
+  );
+
+  const params = await received.promise;
+  await server.shutdown();
+
+  return params;
+}
+
+async function authorizeInBrowser(
+  clientId: string,
+  codeChallenge: string,
+): Promise<string> {
+  const state = crypto.randomUUID();
+  const pendingCallback = waitForCallback(state);
+
+  const authUrl = `${AUTH_ENDPOINT}?${new URLSearchParams({
+    response_type: "code",
+    client_id: clientId,
+    redirect_uri: REDIRECT_URI,
+    code_challenge: codeChallenge,
+    code_challenge_method: "S256",
+    state,
+    scope: SCOPE,
+    resource: RESOURCE,
+  })}`;
+
+  console.log(`Open this URL if the browser does not open:\n${authUrl}`);
+  await new Deno.Command("open", { args: [authUrl] }).output();
+
+  const params = await pendingCallback;
+
+  const code = params.get("code");
+  if (!code) throw new Error(`authorization failed: ${params}`);
+
+  return code;
+}
+
+async function exchangeCode(
+  clientId: string,
+  code: string,
+  codeVerifier: string,
+): Promise<Tokens> {
+  const response = await fetch(TOKEN_ENDPOINT, {
+    method: "POST",
+    body: new URLSearchParams({
+      grant_type: "authorization_code",
+      code,
+      redirect_uri: REDIRECT_URI,
+      client_id: clientId,
+      code_verifier: codeVerifier,
+      resource: RESOURCE,
+    }),
+  });
+
+  if (!response.ok) {
+    throw new Error(
+      `token exchange failed: HTTP ${response.status} ${await response.text()}`,
+    );
+  }
+
+  const tokens: Tokens = await response.json();
+  if (!tokens.refresh_token) throw new Error("no refresh_token was issued");
+
+  return tokens;
+}
+
+async function writeStorage(storage: OAuthStorage): Promise<void> {
+  await Deno.writeTextFile(STORAGE_PATH, JSON.stringify(storage, null, 2));
+}
+
+await assertMcpHubStopped();
+
+const storage = await readStorage();
+const newRelicEntry = storage[RESOURCE];
+const clientId = newRelicEntry.clientInfo.client_id;
+
+const { codeVerifier, codeChallenge } = await createPkce();
+
+const code = await authorizeInBrowser(clientId, codeChallenge);
+
+newRelicEntry.tokens = await exchangeCode(clientId, code, codeVerifier);
+
+// Why not keep the empty client_secret:
+// the MCP SDK then refreshes with client_secret_basic and fails silently.
+delete newRelicEntry.clientInfo.client_secret;
+
+await writeStorage(storage);
+console.log(`Updated ${STORAGE_PATH}. Start mcp-hub again.`);
