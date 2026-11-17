@@ -89,7 +89,7 @@ tfupdate = "0.10.3"
 "npm:task-master-ai" = "0.43.1"
 "pipx:oraios/serena" = { version = "v2.1.0", python = "3.14" }
 agent-browser = "0.43.0"
-twg= "1.4.4"
+twg= "1.4.5"
 
 [settings]
 idiomatic_version_file_enable_tools = ["go", "node", "ruby"]
