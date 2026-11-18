@@ -11,7 +11,7 @@ elm = { version = "0.19.3", bin = "elm" }
 go-jsonnet = "0.22.0"
 perl = "5.44.0"
 
-uv = "0.13.8"
+uv = "0.13.9"
 
 "gem:neovim" = "0.10.0"
 "npm:neovim" = "5.5.0"
@@ -43,13 +43,13 @@ trivy = "0.76.2"
 "aqua:babarot/gh-infra" = "0.20.0"
 "aqua:github/gh-actions-lock" = "0.4.1"
 "aqua:suzuki-shunsuke/pinact" = "5.0.2"
-act = "0.2.97"
+act = "0.2.98"
 github-cli = "2.104.0"
 
 "aqua:fujiwara/ecsta" = "0.8.2"
 "aqua:go-to-k/cls3" = "0.32.6"
 "aqua:k1LoW/awsdo" = "1.4.5"
-aws-cli = { version = "2.40.3", symlink_bins = "true" }
+aws-cli = { version = "2.40.4", symlink_bins = "true" }
 aws-sam = { version = "1.172.1", symlink_bins = "true" }
 ecspresso = "3.0.0"
 
@@ -81,11 +81,11 @@ tfupdate = "0.10.3"
 "npm:ccusage" = "20.0.51"
 "npm:mcp-hub" = "4.2.1"
 
-"aqua:openclaw/gogcli" = "0.48.0"
+"aqua:openclaw/gogcli" = "0.48.1"
 "go:github.com/hashicorp/terraform-mcp-server/cmd/terraform-mcp-server" = "1.4.1"
-"npm:@drawio/mcp" = "1.12.0"
+"npm:@drawio/mcp" = "1.13.0"
 "npm:@modelcontextprotocol/server-sequential-thinking" = "2026.8.31"
-"npm:ctx7" = "0.11.1"
+"npm:ctx7" = "0.12.1"
 "npm:task-master-ai" = "0.43.1"
 "pipx:oraios/serena" = { version = "v2.1.0", python = "3.14" }
 agent-browser = "0.43.0"
