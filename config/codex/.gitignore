@@ -21,6 +21,8 @@
 /.codex-global-state.json.bak
 /.sqlite-maintenance.lock
 /auth.json
+/auth.json.lock
+/auth.lock
 /chrome-native-hosts-v2.json
 /goals_1.sqlite
 /goals_1.sqlite-shm
