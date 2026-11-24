@@ -19,6 +19,7 @@
 /vendor_imports/
 /.codex-global-state.json
 /.codex-global-state.json.bak
+/.codex-global-state.sqlite
 /.sqlite-maintenance.lock
 /auth.json
 /auth.json.lock
