@@ -130,6 +130,9 @@ defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 64 '{ en
 # System Settings >> Keyboard >> Keyboard Shortcuts... >> Spotlight >> Show Finder search window: off
 defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 65 '{ enabled = 0; value = { parameters = (32, 49, 1572864); type = standard; }; }'
 
+# System Settings >> Keyboard >> Keyboard Shortcuts... >> Mission Control >> Quick Note: off
+defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 190 '{ enabled = 0; value = { parameters = (113, 12, 8388608); type = standard; }; }'
+
 # System Settings >> Keyboard >> Text Input >> Input Sources: ABC and Japanese - Romaji
 defaults write com.apple.HIToolbox AppleEnabledInputSources -array-add '{ "Bundle ID" = com.apple.inputmethod.Kotoeri.RomajiTyping; InputSourceKind = "Input Mode"; "Input Mode" = com.apple.inputmethod.Japanese; }'
 defaults write com.apple.HIToolbox AppleEnabledInputSources -array-add '{ "Bundle ID" = com.apple.inputmethod.Kotoeri.RomajiTyping; InputSourceKind = "Keyboard Input Method"; }'
