@@ -14,6 +14,8 @@ if [[ "$answer" =~ ^[Yy]$ ]]; then
 	gh skill install upstash/context7 find-docs '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
 fi
 
+/opt/homebrew/bin/mise audit || true
+
 rm -rf "$HOME/.agents/"
 rm -rf "$HOME/.aws/"
 rm -rf "$HOME/.cargo/"
