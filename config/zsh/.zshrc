@@ -46,7 +46,7 @@ alias fd='fd --hidden --exclude=.git/ --exclude=.terraform/'
 alias grep='rg'
 alias rg='rg --hidden --glob-not=.git/ --glob-not=.terraform/'
 
-alias cat='bat'
+alias cat='bat --sanitize=auto'
 alias diff='delta'
 # alias sed='sd'
 
