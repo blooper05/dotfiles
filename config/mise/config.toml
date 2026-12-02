@@ -2,22 +2,22 @@
 bun = "1.4.5"
 deno = "2.9.8"
 go = "1.27.4"
-node = "26.13.1"
+node = "26.14.0"
 python = "3.15.2"
 ruby = "4.0.10"
-rust = "1.100.0"
+rust = "1.100.1"
 
 elm = { version = "0.19.3", bin = "elm" }
 go-jsonnet = "0.22.0"
 perl = "5.44.0"
 
-uv = "0.13.9"
+uv = "0.13.10"
 
 "gem:neovim" = "0.10.0"
 "npm:neovim" = "5.5.0"
 "pipx:pynvim" = "0.6.0"
 
-"npm:markuplint" = "5.6.1"
+"npm:markuplint" = "5.7.0"
 "pipx:gitlint-core" = "0.19.1"
 "pipx:sqlfluff" = "4.5.0"
 actionlint = "1.7.12"
@@ -40,56 +40,56 @@ redis-cli = "8.10.3"
 sops = "3.13.3"
 trivy = "0.76.2"
 
-"aqua:babarot/gh-infra" = "0.20.0"
+"aqua:babarot/gh-infra" = "0.22.0"
 "aqua:github/gh-actions-lock" = "0.5.1"
 "aqua:suzuki-shunsuke/pinact" = "5.0.2"
-act = "0.2.98"
-github-cli = "2.105.0"
+act = "0.2.99"
+github-cli = "2.106.0"
 
 "aqua:fujiwara/ecsta" = "0.8.2"
 "aqua:go-to-k/cls3" = "0.33.0"
 "aqua:k1LoW/awsdo" = "1.4.5"
-aws-cli = { version = "2.42.1", symlink_bins = "true" }
-aws-sam = { version = "1.174.0", symlink_bins = "true" }
+aws-cli = { version = "2.43.0", symlink_bins = "true" }
+aws-sam = { version = "1.174.1", symlink_bins = "true" }
 ecspresso = "3.0.0"
 
 "aqua:argoproj-labs/argocd-autopilot" = "0.4.20"
 "github:bakito/kube-metrics" = "0.2.1"
-argocd = "3.6.2"
+argocd = "3.6.3"
 helm = "4.3.2"
 helm-diff = { version = "3.15.15", bin = "diff", bin_path = "diff/bin", rename_exe = "helm-diff" }
 k9s = "0.51.0"
 kube-capacity = "0.8.0"
-kubectl = "1.37.2"
+kubectl = "1.37.3"
 kubie = "0.28.0"
 kustomize = "5.8.3"
 popeye = "0.22.1"
 stern = "1.35.0"
 
-packer = "1.16.2"
+packer = "1.16.3"
 terraform = "1.17.2"
 terraform-docs = "0.25.1"
-terragrunt = "1.2.2"
+terragrunt = "1.2.3"
 tflint = "0.66.0"
 tfsec = "1.28.14"
 tfupdate = "0.10.3"
 
-"pipx:plamo-translate" = { version = "1.2.0", python = "3.13" }
+"pipx:plamo-translate" = { version = "1.2.1", python = "3.13" }
 
 "github:babarot/c-c-statusline" = "0.5.1"
 "npm:@zed-industries/claude-code-acp" = "0.16.2"
-"npm:ccusage" = "20.0.51"
+"npm:ccusage" = "20.1.2"
 "npm:mcp-hub" = "4.2.1"
 
-"aqua:openclaw/gogcli" = "0.48.1"
+"aqua:openclaw/gogcli" = "0.48.2"
 "go:github.com/hashicorp/terraform-mcp-server/cmd/terraform-mcp-server" = "1.4.1"
-"npm:@drawio/mcp" = "1.13.0"
+"npm:@drawio/mcp" = "1.13.1"
 "npm:@modelcontextprotocol/server-sequential-thinking" = "2026.8.31"
-"npm:ctx7" = "0.12.2"
+"npm:ctx7" = "0.13.1"
 "npm:task-master-ai" = "0.43.1"
 "pipx:oraios/serena" = { version = "v2.1.0", python = "3.14" }
-agent-browser = "0.43.0"
-twg= "1.4.6"
+agent-browser = "0.45.0"
+twg= "1.4.8"
 
 [settings]
 idiomatic_version_file_enable_tools = ["go", "node", "ruby"]
