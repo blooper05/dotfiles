@@ -43,6 +43,7 @@
 /queue_1.sqlite-shm
 /queue_1.sqlite-wal
 /session_index.jsonl
+/session_index.jsonl.lock
 /state_5.sqlite
 /state_5.sqlite-shm
 /state_5.sqlite-wal
