@@ -8,6 +8,7 @@ metadata:
     github-path: skills/pinact
     github-ref: refs/tags/v5.0.2
     github-repo: https://github.com/suzuki-shunsuke/pinact
+    github-repo-id: "627340432"
     github-tree-sha: 18df7e16e6048abf1740043ce814853ee63e80aa
 name: pinact
 ---
