@@ -9,6 +9,7 @@ notify = ["$CODEX_HOME/computer-use/Codex Computer Use.app/Contents/SharedSuppor
 conversationDetailMode = "STEPS_PROSE"
 followUpQueueMode = "queue"
 git-worktree-root = "$XDG_STATE_HOME/codex/worktrees"
+migratedFollowUpQueueToSteer = true
 projectlessWorkspaceRoot = "$XDG_DATA_HOME/codex/tasks"
 worktree-upstream-refresh-mode = "best-effort"
 
