@@ -11,6 +11,7 @@ followUpQueueMode = "queue"
 git-worktree-root = "$XDG_STATE_HOME/codex/worktrees"
 migratedFollowUpQueueToSteer = true
 projectlessWorkspaceRoot = "$XDG_DATA_HOME/codex/tasks"
+sidebar-show-projects-in-recents = false
 worktree-upstream-refresh-mode = "best-effort"
 
 [features]
