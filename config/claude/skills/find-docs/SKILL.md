@@ -5,9 +5,10 @@ description: |-
     Use even when you think you know the answer — do not rely on training data for API details, signatures, or configuration options as they are frequently outdated. Always verify against current docs. Prefer this over web search for library documentation and API details.
 metadata:
     github-path: skills/find-docs
-    github-ref: refs/tags/@upstash/context7-opencode@0.2.2
+    github-ref: refs/tags/@upstash/context7-mcp@4.9.2
     github-repo: https://github.com/upstash/context7
-    github-tree-sha: 909aeb8682313970ebfe48b63b149400c8bd65b5
+    github-repo-id: "955620917"
+    github-tree-sha: 146b79feebcd237647c93f0241e7ba9bee7813c9
 name: find-docs
 ---
 # Documentation Lookup
@@ -67,7 +68,7 @@ Each result includes:
 - **Code Snippets** — Number of available code examples
 - **Source Reputation** — Authority indicator (High, Medium, Low, or Unknown)
 - **Benchmark Score** — Quality indicator (100 is the highest score)
-- **Versions** — List of versions if available. Use one of those versions if the user provides a version in their query. The format is `/org/project/version`.
+- **Versions** — Indexed versions, if any. When the user's project or query names a version, pass it with `--tag` (e.g. `--tag 15.4.3`, or `--tag ^15.4.3` as written in package.json), even when it is not listed: Context7 serves the indexed version that covers it.
 
 ### Selection process
 
@@ -82,19 +83,19 @@ Each result includes:
 4. If no good matches exist, clearly state this and suggest query refinements
 5. For ambiguous queries, request clarification before proceeding with a best-guess match
 
-### Version-specific IDs
+### Versions
 
-If the user mentions a specific version, use a version-specific library ID:
+If the user's project or question names a version, pass it with `--tag`:
 
 ```bash
 # General (latest indexed)
 npx ctx7@latest docs /vercel/next.js "How to set up app router"
 
 # Version-specific
-npx ctx7@latest docs /vercel/next.js/v16.2.9 "How to set up app router"
+npx ctx7@latest docs /vercel/next.js "How to set up app router" --tag 16.2.9
 ```
 
-The available versions are listed in the `library` command output. Use the closest match to what the user specified.
+The available versions are listed in the `library` command output. Pass the exact version the user specified, even when it is not listed: Context7 serves the indexed version that covers it.
 
 ## Step 2: Query Documentation
 
