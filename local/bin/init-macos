@@ -29,6 +29,9 @@ defaults write NSGlobalDomain AppleLanguages -array 'en-JP' 'ja-JP'
 # System Settings >> General >> Sharing >> Local hostname: MacBookPro.local
 sudo scutil --set LocalHostName MacBookPro
 
+# System Settings >> General >> Sharing >> Remote Login: on
+sudo systemsetup -setremotelogin on
+
 # System Settings >> Appearance >> Appearance: Dark
 osascript -e 'tell application "System Events" to tell appearance preferences to set dark mode to true'
 
@@ -230,3 +233,9 @@ defaults write com.brnbw.Poof Poof.configDirectoryPath -string "$HOME/.config/po
 # Get Tuna to follow the XDG Base Directory Specification
 defaults write com.brnbw.Tuna ConfigSyncUsesCustomFolder -bool true
 defaults write com.brnbw.Tuna ConfigSyncCustomFolderPath -string "$HOME/.config/tuna"
+
+# Rex >> Settings >> General >> Client Info >> Remote Control: on
+defaults write com.superlogical.rex rex.client.remoteControl -bool true
+
+# Rex >> Settings >> General >> App Icon >> Show app icon: Dock only
+defaults write com.superlogical.rex Workspace.appIconVisibility -string 'dockOnly'
