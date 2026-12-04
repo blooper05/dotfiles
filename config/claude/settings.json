@@ -157,6 +157,7 @@
       "mcp__plugin_mcphub_mcphub__aws_knowledge_mcp_server__aws___search_documentation"
     ],
     "deny": [
+      "Agent(isolation:worktree)",
       "Bash(bash -c *)",
       "Bash(cd *)",
       "Bash(git --git-dir *)",
@@ -181,6 +182,7 @@
       "Bash(kubectl replace *)",
       "Bash(su *)",
       "Bash(sudo *)",
+      "EnterWorktree",
       "NotebookEdit"
     ],
     "defaultMode": "auto"
@@ -220,7 +222,8 @@
     ]
   },
   "worktree": {
-    "baseRef": "fresh"
+    "baseRef": "fresh",
+    "bgIsolation": "none"
   },
   "enableArtifact": false,
   "statusLine": {
