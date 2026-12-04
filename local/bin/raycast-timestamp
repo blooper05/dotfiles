@@ -1,9 +1,0 @@
-#!/bin/bash
-
-# @raycast.schemaVersion 1
-# @raycast.title timestamp
-# @raycast.mode silent
-
-# @raycast.icon ⏱️
-
-date -u -Iseconds | tee >(pbcopy)
