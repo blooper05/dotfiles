@@ -130,6 +130,9 @@ setopt pushd_ignore_dups # Do not store duplicates in the stack.
 # Homebrew Bundle {{{2
 export HOMEBREW_BUNDLE_FILE=$XDG_CONFIG_HOME/homebrew/Brewfile
 
+# Ghostty {{{2
+bindkey '^[[109;5u' accept-line
+
 # Neovim {{{2
 alias vi='nvim'
 alias vim='nvim'
@@ -171,7 +174,7 @@ export REDISCLI_HISTFILE=$XDG_DATA_HOME/redis/rediscli_history
 export REDISCLI_RCFILE=$XDG_CONFIG_HOME/redis/redisclirc
 
 # skim {{{2
-export SKIM_DEFAULT_OPTIONS='--multi --layout=reverse --ansi --select-1 --exit-0'
+export SKIM_DEFAULT_OPTIONS='--bind=ctrl-m:accept --multi --layout=reverse --ansi --select-1 --exit-0'
 
 # anyframe {{{2
 bindkey '^k' anyframe-widget-kill
