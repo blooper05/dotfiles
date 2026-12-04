@@ -1,5 +1,3 @@
-Always work inside a git worktree, never in the main working tree.
-
 When delegating to sub-agents, inherit the parent's CWD.
 Never use `isolation: "worktree"` for sub-agents.
 
