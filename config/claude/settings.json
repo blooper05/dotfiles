@@ -189,17 +189,6 @@
   },
   "model": "claude-opus-5-5",
   "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Write|Edit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "$XDG_CONFIG_HOME/claude/hooks/require-worktree.ts"
-          }
-        ]
-      }
-    ],
     "WorktreeCreate": [
       {
         "hooks": [
