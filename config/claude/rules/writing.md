@@ -18,3 +18,6 @@ For markup, base spacing on the visible text, not on the surrounding syntax.
 
 Preserve conventional spacing in Latin notation
 such as numbers with units or symbols.
+
+Polish prose written for people, including chat replies:
+Japanese with yomiyasu, and English with pstack:unslop.
