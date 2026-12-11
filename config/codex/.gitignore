@@ -16,6 +16,7 @@
 /sqlite/
 /thread-writer-locks/
 /tmp/
+/tui-thread-reference-capabilities/
 /vendor_imports/
 /.codex-global-state.json
 /.codex-global-state.json.bak
