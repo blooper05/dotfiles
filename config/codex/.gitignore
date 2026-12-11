@@ -2,6 +2,7 @@
 /.tmp/
 /ambient-suggestions/
 /app-server-control/
+/app-server-daemon/
 /archived_sessions/
 /attachments/
 /cache/
