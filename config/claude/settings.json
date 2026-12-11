@@ -158,9 +158,13 @@
     ],
     "deny": [
       "Agent(isolation:worktree)",
+      "Bash(awsdo *)",
       "Bash(bash -c *)",
       "Bash(cd *)",
       "Bash(gh pr checkout *)",
+      "Bash(ghq clone *)",
+      "Bash(ghq get *)",
+      "Bash(ghq rm *)",
       "Bash(git --git-dir *)",
       "Bash(git --work-tree *)",
       "Bash(git -C *)",
