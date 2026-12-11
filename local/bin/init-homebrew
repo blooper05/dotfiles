@@ -20,6 +20,7 @@ EOF
 
 export CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.config/claude}"
 /opt/homebrew/bin/herdr integration install claude
+/opt/homebrew/bin/rex skill setup --agent claude --session-naming
 
 /opt/homebrew/bin/ollama pull gpt-oss:20b
 /opt/homebrew/bin/ollama pull devstral-small-2:24b
