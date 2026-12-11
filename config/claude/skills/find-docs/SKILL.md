@@ -5,7 +5,7 @@ description: |-
     Use even when you think you know the answer — do not rely on training data for API details, signatures, or configuration options as they are frequently outdated. Always verify against current docs. Prefer this over web search for library documentation and API details.
 metadata:
     github-path: skills/find-docs
-    github-ref: refs/tags/@upstash/context7-mcp@4.9.4
+    github-ref: refs/tags/@upstash/context7-mcp@4.9.8
     github-repo: https://github.com/upstash/context7
     github-repo-id: "955620917"
     github-tree-sha: 146b79feebcd237647c93f0241e7ba9bee7813c9
