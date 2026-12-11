@@ -18,6 +18,9 @@ EOF
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 /opt/homebrew/bin/brew bundle --file="$HOME/.config/homebrew/Brewfile"
 
+export CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.config/claude}"
+/opt/homebrew/bin/herdr integration install claude
+
 /opt/homebrew/bin/ollama pull gpt-oss:20b
 /opt/homebrew/bin/ollama pull devstral-small-2:24b
 /opt/homebrew/bin/ollama pull mistral-small3.2:24b

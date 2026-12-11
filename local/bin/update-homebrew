@@ -21,6 +21,7 @@ if [[ "$answer" =~ ^[Yy]$ ]]; then
 	claude plugin update --scope=user yomiyasu@yomiyasu
 
 	herdr --skill | tee "$CLAUDE_CONFIG_DIR/skills/herdr/SKILL.md"
+	herdr integration install claude
 fi
 
 rm -rf "$HOME/.colima/"
