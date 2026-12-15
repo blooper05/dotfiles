@@ -24,10 +24,6 @@
     "terraform-mcp-server": {
       "disabled": false,
       "command": "terraform-mcp-server"
-    },
-    "taskmaster-ai": {
-      "disabled": true,
-      "command": "task-master-ai"
     }
   }
 }
