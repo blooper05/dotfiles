@@ -14,4 +14,4 @@ init: deploy
 	@local/bin/init-nvim
 
 clean:
-	@-$(foreach val, $(DOTFILES), rm -rfv $(HOME)/.$(val);)
+	@-find $(addprefix $(HOME)/.,$(DOTFILES)) -maxdepth 0 -type l -print -delete
