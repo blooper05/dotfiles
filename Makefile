@@ -5,7 +5,7 @@ DOTFILES := config local/bin zshenv
 deploy:
 	@$(foreach val, $(DOTFILES), ln -sfnv $(abspath $(val)) $(HOME)/.$(val);)
 
-init:
+init: deploy
 	@local/bin/init-macos
 	@local/bin/init-homebrew
 	@local/bin/init-mackup
