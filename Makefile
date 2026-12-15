@@ -3,7 +3,7 @@
 DOTFILES := config local/bin zshenv
 
 deploy:
-	@$(foreach val, $(DOTFILES), mkdir -p $(dir $(HOME)/.$(val)) && ln -sFfnv $(abspath $(val)) $(HOME)/.$(val);)
+	@$(foreach val, $(DOTFILES), mkdir -p $(dir $(HOME)/.$(val)) && ln -sFfnv $(abspath $(val)) $(HOME)/.$(val) &&) true
 
 init: deploy
 	@local/bin/init-macos
