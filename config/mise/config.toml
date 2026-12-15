@@ -88,7 +88,6 @@ tfupdate = "0.10.3"
 "npm:ctx7" = "0.13.3"
 "npm:task-master-ai" = "0.43.1"
 "pipx:oraios/serena" = { version = "v2.1.0", python = "3.14" }
-agent-browser = "0.45.0"
 twg= "1.6.0"
 
 [settings]

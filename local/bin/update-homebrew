@@ -22,6 +22,7 @@ if [[ "$answer" =~ ^[Yy]$ ]]; then
 	herdr --skill | tee "$CLAUDE_CONFIG_DIR/skills/herdr/SKILL.md"
 	herdr integration install claude
 	rex skill setup --agent claude --session-naming
+	cp "$(dirname "$(realpath /opt/homebrew/bin/terminal-browser)")/../skills/default/terminal-browser/SKILL.md" "$CLAUDE_CONFIG_DIR/skills/terminal-browser/SKILL.md"
 fi
 
 rm -rf "$HOME/.colima/"
