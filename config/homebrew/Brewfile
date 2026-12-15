@@ -25,11 +25,11 @@ brew "gnupg"
 brew "gping"
 brew "herdr"
 brew "jq"
-brew "luajit", args: ["HEAD"]
+brew "luajit"
 brew "mackup"
 brew "mas"
 brew "mise"
-brew "neovim", args: ["HEAD"]
+brew "neovim"
 brew "ollama", restart_service: true
 brew "procs"
 brew "ripgrep"
@@ -39,7 +39,7 @@ brew "sk"
 # brew "ssh-copy-id", link: true
 brew "starship"
 brew "termshark"
-brew "tree-sitter-cli", args: ["HEAD"]
+brew "tree-sitter-cli"
 brew "wordnet"
 brew "xh"
 brew "yq"
