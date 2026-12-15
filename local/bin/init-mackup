@@ -2,4 +2,10 @@
 
 set -ex
 
-/opt/homebrew/bin/mackup restore
+for application in aws gem gh git kube netrc ssh; do
+	/opt/homebrew/bin/mackup link "$application"
+done
+
+for application in appcleaner bettertouchtool forklift iina keepingyouawake lightroom openemu photoshop spotify tableplus; do
+	/opt/homebrew/bin/mackup restore "$application"
+done
