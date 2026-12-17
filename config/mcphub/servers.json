@@ -1,9 +1,5 @@
 {
   "mcpServers": {
-    "drawio-mcp": {
-      "disabled": false,
-      "command": "drawio-mcp"
-    },
     "new-relic-mcp": {
       "disabled": false,
       "url": "https://mcp.newrelic.com/mcp/"

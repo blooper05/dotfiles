@@ -19,6 +19,8 @@ if [[ "$answer" =~ ^[Yy]$ ]]; then
 	claude plugin update --scope=user visual-explainer@visual-explainer-marketplace
 	claude plugin update --scope=user yomiyasu@yomiyasu
 
+	gh skill install jgraph/drawio-mcp plugins/claude-code/skills/drawio '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
+
 	herdr --skill | tee "$CLAUDE_CONFIG_DIR/skills/herdr/SKILL.md"
 	herdr integration install claude
 	rex skill setup --agent claude --session-naming

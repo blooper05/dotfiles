@@ -83,7 +83,6 @@ tfupdate = "0.10.3"
 
 "aqua:openclaw/gogcli" = "0.49.0"
 "http:terraform-mcp-server" = { version = "1.4.1", url = 'https://releases.hashicorp.com/terraform-mcp-server/{{ version }}/terraform-mcp-server_{{ version }}_{{ os(macos="darwin") }}_{{ arch(x64="amd64") }}.zip', checksum_url = 'https://releases.hashicorp.com/terraform-mcp-server/{{ version }}/terraform-mcp-server_{{ version }}_SHA256SUMS', version_list_url = "https://api.releases.hashicorp.com/v1/releases/terraform-mcp-server", version_order = "semver" }
-"npm:@drawio/mcp" = "1.14.0"
 "npm:ctx7" = "0.13.5"
 "pipx:oraios/serena" = { version = "v2.1.0", python = "3.14" }
 twg= "1.6.1"
