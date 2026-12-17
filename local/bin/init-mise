@@ -5,6 +5,7 @@ set -ex
 mkdir -p "$HOME/.local/share/gnupg"
 
 /opt/homebrew/bin/mise install
+/opt/homebrew/bin/mise skills sync --global
 
 rm -rf "$HOME/.cargo/"
 rm -rf "$HOME/.rustup/"

@@ -1,4 +1,12 @@
 /kanary/
-/twg/
-/twg-*/
+/.mise-skills.json
+/drawio
+/find-docs
+/pinact
+/refactor-module
+/terraform-search-import
+/terraform-style-guide
+/terraform-test
+/twg
+/twg-*
 __pycache__

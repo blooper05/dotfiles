@@ -9,9 +9,8 @@ read -r -p "Upgrade outdated packages now? (y/N): " answer || true
 if [[ "$answer" =~ ^[Yy]$ ]]; then
 	/opt/homebrew/bin/mise upgrade --bump --prune
 
-	gh skill install atlassian/twg-cli --all '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
-	gh skill install suzuki-shunsuke/pinact pinact '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
-	gh skill install upstash/context7 find-docs '--agent=claude-code' '--scope=user' --allow-hidden-dirs --force
+	/opt/homebrew/bin/mise skills upgrade
+	/opt/homebrew/bin/mise skills sync --global --prune
 fi
 
 /opt/homebrew/bin/mise audit || true
