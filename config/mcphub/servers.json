@@ -1,9 +1,5 @@
 {
   "mcpServers": {
-    "new-relic-mcp": {
-      "disabled": false,
-      "url": "https://mcp.newrelic.com/mcp/"
-    },
     "serena-mcp": {
       "disabled": false,
       "command": "serena",
