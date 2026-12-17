@@ -32,6 +32,7 @@
 /goals_1.sqlite
 /goals_1.sqlite-shm
 /goals_1.sqlite-wal
+/history.jsonl
 /installation_id
 /logs_1.sqlite
 /logs_1.sqlite-shm
@@ -48,6 +49,8 @@
 /queue_1.sqlite-wal
 /session_index.jsonl
 /session_index.jsonl.lock
+/slash_command_usage.json
+/slash_command_usage.lock
 /state_5.sqlite
 /state_5.sqlite-shm
 /state_5.sqlite-wal
@@ -55,3 +58,4 @@
 /thread_history_1.sqlite-shm
 /thread_history_1.sqlite-wal
 /transcription-history.jsonl
+/turn_metadata_1.sqlite
