@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "aws-knowledge": {
+      "type": "http",
+      "url": "https://knowledge-mcp.global.api.aws"
+    },
+    "serena": {
+      "command": "serena",
+      "args": [
+        "start-mcp-server",
+        "--context=claude-code",
+        "--project-from-cwd",
+        "--enable-web-dashboard=false"
+      ]
+    },
+    "terraform": {
+      "command": "terraform-mcp-server"
+    }
+  }
+}
