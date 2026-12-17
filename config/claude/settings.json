@@ -129,7 +129,6 @@
       "mcp__plugin_mcphub_mcphub__new_relic_mcp__list_synthetic_monitors",
       "mcp__plugin_mcphub_mcphub__new_relic_mcp__search_entity_with_tag",
       "mcp__plugin_mcphub_mcphub__new_relic_mcp__search_incident",
-      "mcp__plugin_mcphub_mcphub__sequential_thinking__sequentialthinking",
       "mcp__plugin_mcphub_mcphub__serena_mcp__activate_project",
       "mcp__plugin_mcphub_mcphub__serena_mcp__check_onboarding_performed",
       "mcp__plugin_mcphub_mcphub__serena_mcp__delete_memory",

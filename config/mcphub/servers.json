@@ -8,10 +8,6 @@
       "disabled": false,
       "url": "https://mcp.newrelic.com/mcp/"
     },
-    "sequential-thinking": {
-      "disabled": false,
-      "command": "mcp-server-sequential-thinking"
-    },
     "serena-mcp": {
       "disabled": false,
       "command": "serena",
